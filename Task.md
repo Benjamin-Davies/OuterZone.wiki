@@ -1,6 +1,5 @@
-# Task/Hei Mahi
 You are required to produce a simple game.
-## Program Specifications
+# Program Specifications
 * Give clear user instructions when game starts.
 * The game should be where the player controls an object (e.g, spacecraft, animal),
 which is able to move about the game area. (If you wish to produce a different game
