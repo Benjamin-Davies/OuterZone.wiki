@@ -1,15 +1,14 @@
 # Game Concept
 
-I will create a simple platformer with a jungle theme. The player will control a jungle explorer, who must navigate through a dense jungle with roots, branches, pits, and possibly vines. The explorer will have a running animation, and a freeze-frame for jumping, crouching, and fallen over. The rendering will be divided into three layers:
+I will create a simple platformer with a jungle theme. The player will control an explorer, who must navigate over bumpy terrain and jump over unusually frequent holes. The rendering will be divided into three layers:
 
 * The foreground, which will contain the obstacles and the floor
-* The character layer, which will contain the protagonist and any npcs
-* The mid-ground, which will contain some trees
-* The background, which will have a parallax effect and contain lots of trees
+* The character layer, which will contain the player
+* The background, which will have a parallax effect and contain lots of clouds
 
 ## Art
 
-The game will be called “In The Outer Zones” because it kinda sounds like “Indiana Jones”. It will have a cartoonish art style, consisting of simple shapes filled with solid colors.
+The game will be called “Outer Zones” because it sounds cool. It will have a simple geometric art style, consisting of mostly rectangles filled with solid colours.
 
 # Program Structure
 
@@ -36,7 +35,9 @@ abstract class PhysicEntity extends Entity
     override void Update(double deltaTime) { …deltaTime }
 
 class Background extends Entity
-class TreeRoot extends Entity
-class Branch extends Entity
+class Floor extends Entity
+class FloorSection extends Entity
 class Explorer extends PhysicsEntity
 ```
+
+In addition to this, the different pages of the app (scenes) will have their own classes that inherit from Entity to simplify my drawing code and make it consistent.
