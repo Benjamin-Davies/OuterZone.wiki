@@ -1,6 +1,6 @@
 Welcome to the OuterZone wiki!
 
-This is where I will document my process. You can find more detail on exactly what in the commit history. I accidentally deleted all of my issues so sorry that you can't see them.
+This is where I will document my process. You can find more detail on exactly what in the commit history.
 
 # Gameplay footage
 
