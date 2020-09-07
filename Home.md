@@ -2,6 +2,8 @@ Welcome to the OuterZone wiki!
 
 This is where I will document my process. You can find more detail on exactly what in the commit history.
 
+All sounds are free for non-commercial use from [Orange Free Sounds](http://www.orangefreesounds.com/).
+
 # Gameplay footage
 
 * [Tutorial demo](https://drive.google.com/file/d/1OtZIYwNxrE-lp1j-xf7SRQWHG0H6eA1h/view)
